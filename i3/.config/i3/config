@@ -190,6 +190,8 @@ bindsym $mod+z exec --no-startup-id wezterm --config window_background_opacity=0
 
 bindsym $mod+p exec --no-startup-id arandr
 
+bindsym $mod+Tab exec "thunar"
+
 for_window [class="Change Background"] floating enable, move position 50 50, resize set 600 300, border pixel 1
 for_window [class="BarPopup"] floating enable, move position 1270 150, resize set 650 900, border pixel 1
 for_window [class="matplotlib"] floating enable, resize set 800 600, border pixel 1, move position 1075 25
