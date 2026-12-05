@@ -1,0 +1,11 @@
+[Unit]
+Description=Screen rotation daemon
+
+[Service]
+ExecStart=rotatron daemon
+ExecStopPost=/usr/bin/rm -f /tmp/rotatron.sock
+Restart=on-failure
+
+[Install]
+WantedBy=default.target
+

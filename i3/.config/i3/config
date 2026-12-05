@@ -71,12 +71,11 @@ exec --no-startup-id /usr/lib/mate-polkit/polkit-mate-authentication-agent-1 &
 # Start Polybar
 # exec_always --no-startup-id $HOME/.config/polybar/launch.sh
 exec_always --no-startup-id qs -n
-exec_always --no-startup-id $HOME/Code/rotatron/zig-out/bin/rotatron daemon
 # exec_always --no-startup-id (pkill qs &> /dev/null; qs -p $HOME/Code/qickbar/shell.qml) &
 # exec_always --no-startup-id (pkill qs &> /dev/null; qs -p $HOME/.tmp/qs/Brain_Shell) &
 
 # Auto rotate screen
-exec_always --no-startup-id 2in1screen &
+# exec_always --no-startup-id 2in1screen &
 
 # Use pactl to adjust volume in PulseAudio.
 # set $refresh_i3status killall -SIGUSR1 i3status
