@@ -1,0 +1,3 @@
+set highlight-color        "%%p1#77"
+set highlight-fg           "#000000"
+set highlight-active-color "%%c1#99"

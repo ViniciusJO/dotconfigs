@@ -42,3 +42,5 @@ alias grep='grep --color=auto'
 
 alias vv='NVIM_APPNAME=nvim-new nvim'
 alias vo='NVIM_APPNAME=nvim_old nvim'
+
+alias zt='zathura'

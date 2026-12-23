@@ -1,0 +1,11 @@
+set recolor true
+map p print
+
+set statusbar-h-padding 0
+set statusbar-v-padding 0
+
+set page-padding 1
+
+map i recolor
+
+include ../../.cache/zathura_colors
