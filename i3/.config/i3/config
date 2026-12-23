@@ -200,8 +200,10 @@ for_window [class="tabby"] floating enable, resize set 1720 980, border pixel 1,
 for_window [class="Arandr"] floating enable, resize set 1720 980, border pixel 1, move position center 
 
 for_window [class="WebApp-ChatGPT*"] move to scratchpad 
+for_window [class="WebApp-Claude*"] move to scratchpad 
 #, move position 100 50, resize set 1720 980, border pixel 1
-bindsym $mod+x [class="WebApp-ChatGPT*"] scratchpad show
+bindsym $mod+x [class="WebApp-Claude*"] scratchpad show
+bindsym $mod+Shift+x [class="WebApp-ChatGPT*"] scratchpad show
 
 
 
