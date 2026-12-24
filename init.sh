@@ -106,6 +106,7 @@ stow             \
   vlc/           \
 	wallpapers/    \
 	wezterm/       \
+  zathura/       \
 	zsh/           \
 
 # Default wallpaper
